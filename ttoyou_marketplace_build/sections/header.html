@@ -1,0 +1,130 @@
+<header class="site-header">
+  <div class="tto-container">
+    <div class="header-topline">
+      <a href="index.html" class="brand-logo" aria-label="TtoYou home">
+        <img src="assets/images/tty-logo-icon-new.png" alt="TtoYou logo">
+      </a>
+
+      <button class="location-pill" type="button" aria-label="Delivery location" data-requires-auth="Choose delivery location">
+        <i class="bi bi-geo-alt"></i>
+        <span>Deliver to <strong>USA</strong></span>
+      </button>
+
+      <form class="global-search" id="globalSearchForm">
+        <select id="globalSearchCategory" aria-label="Search category">
+          <option value="all">All</option>
+          <option value="mall">Mall</option>
+          <option value="sell-2c">Sell 2C</option>
+          <option value="sell-2b">Sell 2B</option>
+          <option value="advertise">Advertise</option>
+          <option value="wall">Wall</option>
+          <option value="reviews">Reviews</option>
+          <option value="pricing">Pricing</option>
+        </select>
+
+        <input type="search" id="globalSearchInput" placeholder="Search TtoYou" autocomplete="off">
+
+        <button type="submit" aria-label="Search">
+          <i class="bi bi-search"></i>
+        </button>
+      </form>
+
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open header menu" aria-expanded="false">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <div class="header-actions" id="headerActions">
+        <div class="mobile-auth-buttons">
+          <button class="mobile-auth-btn mobile-login-btn" type="button" data-mobile-auth="login">
+            <i class="bi bi-box-arrow-in-right"></i>
+            Login
+          </button>
+
+          <button class="mobile-auth-btn mobile-signup-btn" type="button" data-mobile-auth="signup">
+            <i class="bi bi-person-plus"></i>
+            Sign Up
+          </button>
+
+          <a class="mobile-auth-btn mobile-download-btn" href="download-app.html">
+            <i class="bi bi-download"></i>
+            Download
+          </a>
+        </div>
+
+        <select class="language-switch" id="languageSwitch" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+
+        <button class="icon-action" type="button" aria-label="Camera search" data-requires-auth="Camera search">
+          <i class="bi bi-camera"></i>
+        </button>
+
+        <button class="icon-action cart-action" type="button" id="cartButton" aria-label="Cart" data-account-gate="Cart">
+          <i class="bi bi-cart3"></i>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <button class="icon-action" type="button" aria-label="Notifications" data-requires-auth="Notifications">
+          <i class="bi bi-bell"></i>
+        </button>
+
+        <div class="account-dropdown" id="accountDropdown">
+          <button class="account-btn" type="button" id="accountDropdownBtn" aria-expanded="false">
+            <i class="bi bi-person-circle"></i>
+            <span class="account-btn-text">
+              <small id="accountGreeting">Hello, sign in</small>
+              <strong>Account</strong>
+            </span>
+            <i class="bi bi-chevron-down account-chevron"></i>
+          </button>
+
+          <div class="account-menu" id="accountMenu">
+            <div class="account-guest-area" id="accountGuestMenu">
+              <button class="account-signin-btn" type="button" data-auth-focus="login">
+                Sign In
+              </button>
+
+              <p class="account-new-user">
+                New customer?
+                <button type="button" data-auth-focus="signup">Start here</button>
+              </p>
+            </div>
+
+            <div class="account-user-area d-none" id="accountUserMenu">
+              <div class="account-user-box">
+                <span class="account-status-dot"></span>
+                <div>
+                  <small>Logged in as</small>
+                  <strong id="accountUserEmail">user@example.com</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="account-menu-grid">
+              <div>
+                <h4>Your Account</h4>
+                <button type="button" data-account-link="login" data-auth-focus="login">Login</button>
+                <button type="button" data-account-link="signup" data-auth-focus="signup">Sign Up</button>
+                <a href="flow.html?service=account" data-account-gate="Account Dashboard">Account Dashboard</a>
+                <a href="flow.html?service=orders" data-account-gate="Orders">Orders</a>
+                <a href="flow.html?service=wishlist" data-account-gate="Wishlist">Wishlist</a>
+                <a href="flow.html?service=cart" data-account-gate="Cart">Cart</a>
+              </div>
+
+              <div>
+                <h4>Marketplace</h4>
+                <a href="flow.html?service=b2c-store" data-account-gate="Create Store">Create Store</a>
+                <a href="flow.html?service=b2b-seller" data-account-gate="B2B Seller Center">B2B Seller Center</a>
+                <a href="flow.html?service=advertising" data-account-gate="Advertising">Advertising</a>
+                <a href="flow.html?service=reviews-trust" data-account-gate="Reviews and Trust">Reviews & Trust</a>
+                <a href="download-app.html">Download App</a>
+                <button type="button" class="account-logout-btn d-none" id="accountLogoutBtn">Logout</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

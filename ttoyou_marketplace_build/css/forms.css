@@ -1,0 +1,476 @@
+/* ==========================================================================
+   Auth Sidebar / Login Signup Panel
+   --------------------------------------------------------------------------
+   Used for the right-side login/signup area on desktop.
+   On mobile, this section can appear above service tabs.
+   ========================================================================== */
+
+.auth-card-panel {
+  padding: 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+}
+
+/* ==========================================================================
+   Login / Signup Tab Buttons
+   ========================================================================== */
+
+.auth-quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 4px;
+  margin-bottom: 22px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+.auth-tab-btn {
+  min-height: 48px;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 950;
+  cursor: pointer;
+}
+
+.auth-tab-btn.is-active {
+  color: #1d1720;
+  background: var(--brand-pink);
+}
+
+/* ==========================================================================
+   Login / Signup Panels
+   ========================================================================== */
+
+.auth-tab-panel {
+  display: none;
+}
+
+.auth-tab-panel.is-active {
+  display: block;
+}
+
+.auth-tab-panel h2 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: 28px;
+  font-weight: 950;
+}
+
+.auth-tab-panel p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   Social Login / Signup Buttons
+   --------------------------------------------------------------------------
+   Email social button removed because email/password form is already below.
+   ========================================================================== */
+
+.social-auth-row {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.social-auth-btn {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, transform 0.2s ease;
+}
+
+.social-auth-btn:hover {
+  transform: translateY(-1px);
+  background: rgba(245, 169, 200, 0.07);
+  border-color: rgba(245, 169, 200, 0.32);
+}
+
+.social-auth-btn i {
+  color: var(--brand-pink);
+  font-size: 18px;
+}
+
+/* ==========================================================================
+   Divider
+   ========================================================================== */
+
+.auth-divider {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 18px 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.auth-divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border);
+}
+
+.auth-divider span {
+  position: relative;
+  z-index: 1;
+  padding: 0 12px;
+  background: var(--surface);
+}
+
+/* ==========================================================================
+   Auth Forms
+   ========================================================================== */
+
+.auth-form {
+  display: grid;
+  gap: 13px;
+}
+
+.auth-form label {
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.auth-form input,
+.auth-form select {
+  width: 100%;
+  min-height: 52px;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 0 15px;
+  outline: 0;
+}
+
+.auth-form input::placeholder {
+  color: var(--muted-2);
+}
+
+.auth-form input:focus,
+.auth-form select:focus {
+  border-color: rgba(245, 169, 200, 0.48);
+  box-shadow: 0 0 0 4px rgba(245, 169, 200, 0.07);
+}
+
+/* Password field with eye icon */
+.password-field {
+  position: relative;
+}
+
+.password-field input {
+  padding-right: 48px;
+}
+
+.password-field button {
+  position: absolute;
+  top: 0;
+  right: 8px;
+  width: 38px;
+  height: 100%;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+.password-field button:hover {
+  color: var(--brand-pink);
+}
+
+/* ==========================================================================
+   App Download Section
+   --------------------------------------------------------------------------
+   Desktop:
+   - Compact store-style buttons.
+
+   Mobile:
+   - Two buttons stay in one row to avoid taking too much height.
+   ========================================================================== */
+
+.download-app-panel {
+  display: grid;
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.download-app-group {
+  display: grid;
+  gap: 8px;
+}
+
+.download-app-group:not(:last-child) {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.download-app-group > span {
+  display: block;
+  color: var(--text);
+  font-size: 16px;
+  font-weight: 950;
+}
+
+.download-app-group p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.download-store-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.store-download-btn {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--text);
+  background: #09090b;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  text-decoration: none;
+  font-weight: 900;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.store-download-btn:hover {
+  transform: translateY(-2px);
+  background: rgba(245, 169, 200, 0.06);
+  border-color: rgba(245, 169, 200, 0.34);
+}
+
+.store-download-btn i {
+  color: var(--brand-pink);
+  font-size: 20px;
+}
+
+.store-download-btn span {
+  display: grid;
+  line-height: 1.05;
+  font-size: 12px;
+}
+
+.store-download-btn small {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   Auth Responsive
+   ========================================================================== */
+
+@media (max-width: 1040px) {
+  .auth-sidebar {
+    order: -1;
+  }
+}
+
+@media (max-width: 760px) {
+  .auth-sidebar {
+    order: -1;
+  }
+
+  .auth-card-panel {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  /* Mobile: keep forms closed until auth panel is opened by JS */
+  .auth-sidebar:not(.is-open) .auth-tab-panel {
+    display: none;
+  }
+
+  .auth-sidebar:not(.is-open) .download-app-panel {
+    display: block;
+  }
+
+  .auth-tab-btn {
+    min-height: 44px;
+    font-size: 15px;
+  }
+
+  .auth-tab-panel h2 {
+    font-size: 24px;
+  }
+
+  .auth-form input,
+  .auth-form select {
+    min-height: 48px;
+  }
+
+  /* Mobile compact download layout */
+  .download-app-panel {
+    gap: 12px;
+    margin-top: 14px;
+    padding-top: 14px;
+  }
+
+  .download-app-group {
+    gap: 7px;
+  }
+
+  .download-app-group:not(:last-child) {
+    padding-bottom: 12px;
+  }
+
+  .download-app-group > span {
+    font-size: 15px;
+  }
+
+  .download-app-group p {
+    display: none;
+  }
+
+  .download-store-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .store-download-btn {
+    min-height: 42px;
+    justify-content: center;
+    gap: 7px;
+    padding: 0 10px;
+    border-radius: 12px;
+  }
+
+  .store-download-btn i {
+    font-size: 18px;
+  }
+
+  .store-download-btn span {
+    font-size: 11px;
+  }
+
+  .store-download-btn small {
+    display: none;
+  }
+}
+
+@media (max-width: 430px) {
+  .auth-quick-actions {
+    grid-template-columns: 1fr;
+    border-radius: 18px;
+  }
+
+  .auth-tab-btn,
+  .social-auth-btn {
+    border-radius: 14px;
+  }
+
+  .download-store-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .store-download-btn {
+    min-height: 40px;
+    padding: 0 8px;
+  }
+
+  .store-download-btn span {
+    font-size: 10.5px;
+  }
+}
+
+@media (max-width: 360px) {
+  .store-download-btn {
+    gap: 5px;
+    padding: 0 6px;
+  }
+
+  .store-download-btn i {
+    font-size: 16px;
+  }
+
+  .store-download-btn span {
+    font-size: 10px;
+  }
+}
+/* ==========================================================================
+   Final Mobile Fix: Keep download buttons compact in 2 columns
+   ========================================================================== */
+
+@media (max-width: 760px) {
+  .auth-card-panel .download-store-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .auth-card-panel .store-download-btn {
+    min-width: 0;
+    min-height: 42px;
+    padding: 0 8px;
+    justify-content: center;
+    border-radius: 12px;
+  }
+
+  .auth-card-panel .store-download-btn i {
+    font-size: 17px;
+    flex: 0 0 auto;
+  }
+
+  .auth-card-panel .store-download-btn span {
+    min-width: 0;
+    font-size: 10.5px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .auth-card-panel .store-download-btn small {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .auth-card-panel .download-store-row {
+    gap: 6px !important;
+  }
+
+  .auth-card-panel .store-download-btn {
+    min-height: 38px;
+    padding: 0 6px;
+    gap: 5px;
+  }
+
+  .auth-card-panel .store-download-btn i {
+    font-size: 15px;
+  }
+
+  .auth-card-panel .store-download-btn span {
+    font-size: 9.5px;
+  }
+}

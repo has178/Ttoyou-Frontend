@@ -1,0 +1,21 @@
+:root {
+  --bg: #171719;
+  --surface: #202023;
+  --surface-2: #2a292d;
+  --surface-3: #343237;
+  --text: #fff7fb;
+  --muted: #c9bdc7;
+  --muted-2: #948a93;
+  --brand-pink: #f5a9c8;
+  --brand-pink-strong: #ff8fbd;
+  --brand-navy: #303861;
+  --brand-blue: #566ca8;
+  --gold: #f2d39b;
+  --green: #56c884;
+  --border: rgba(245, 169, 200, 0.18);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.32);
+  --radius-lg: 26px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --container: 1480px;
+}

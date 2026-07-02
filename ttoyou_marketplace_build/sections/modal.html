@@ -1,0 +1,50 @@
+<div class="toast-notification" id="authToast" role="status" aria-live="polite">
+  <div class="toast-icon">
+    <i class="bi bi-check-circle-fill"></i>
+  </div>
+
+  <strong id="authToastMessage">Please register or login to TtoYou</strong>
+
+  <button type="button" id="authToastClose" aria-label="Close notification">
+    <i class="bi bi-x-lg"></i>
+  </button>
+</div>
+
+<div class="app-modal" id="paymentModal" aria-hidden="true">
+  <div class="app-modal-card payment-card">
+    <button type="button" class="modal-close" data-close-payment aria-label="Close">
+      <i class="bi bi-x-lg"></i>
+    </button>
+
+    <div class="modal-icon">
+      <i class="bi bi-credit-card"></i>
+    </div>
+
+    <h2 id="paymentModalTitle">Payment</h2>
+    <p id="paymentModalText">Stripe payment placeholder.</p>
+
+    <form class="payment-form">
+      <label>Card Holder</label>
+      <input type="text" placeholder="Full name">
+
+      <label>Card Number</label>
+      <input type="text" placeholder="4242 4242 4242 4242">
+
+      <div class="two-col">
+        <div>
+          <label>Expiry</label>
+          <input type="text" placeholder="MM/YY">
+        </div>
+
+        <div>
+          <label>CVC</label>
+          <input type="text" placeholder="123">
+        </div>
+      </div>
+
+      <button type="button" class="btn-brand w-100" data-close-payment>
+        Continue Payment
+      </button>
+    </form>
+  </div>
+</div>
